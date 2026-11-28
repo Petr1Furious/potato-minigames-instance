@@ -102,3 +102,8 @@ version = 1
 options = [
   { key = ["playBreakSound"], value = false },
 ]
+
+[[paths]]
+path = "config/fabric_loader_dependencies.json"
+type = "delete"
+version = 1
