@@ -7,7 +7,7 @@ auth_backend = { type = "telegram", auth_base_url = "https://mc-auth.petr1furiou
 
 [publish]
 base_url = "https://mc.petr1furious.me/data"
-target = "rsync://minecraft@petr1furious.me/home/minecraft/srv/potato-launcher/site/data"
+target = "rsync://minecraft@petr1furious.me:2223/home/minecraft/srv/potato-launcher/site/data"
 mirror = true
 
 [client]
